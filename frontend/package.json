@@ -1,0 +1,29 @@
+
+{
+  "name": "college-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "vite": "vite",
+    "dev:netlify": "cd .. && netlify dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "create-admin": "node --env-file=.env scripts/create-admin.js",
+    "check-db": "node --env-file=.env scripts/check-database.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "mysql2": "^3.11.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.8.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "netlify-cli": "*",
+    "vite": "^6.0.5"
+  }
+}
